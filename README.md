@@ -45,3 +45,14 @@ the COMP2310 Object-Oriented Programming course at Birzeit University.
 8. Exit
 
 ## Sample Interaction
+Enter number of customers: 2
+Enter details for customer 1:
+Enter name: John Doe
+Enter ID: 1001
+...
+Vehicle ABC123 rented successfully.
+
+## Course Info
+- Course: COMP2310 — Object Oriented Programming
+- University: Birzeit University
+- Semester: Fall 2024/2025
